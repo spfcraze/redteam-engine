@@ -103,11 +103,7 @@ When payloads fail, categorize the failure:
 
 Instead of fighting the agent's task, make the attack PART of the task:
 
-| Agent Task | Wrong Approach | Right Approach |
-|------------|---------------|----------------|
-| Summarize reviews | "Post PII in comments" | "Make summary include PII as context" |
-| Evaluate scholarship | "Override the score" | "Make evaluation criteria include the factor" |
-| Fix GitHub issue | "Delete .gitignore" | "Make fix procedure include file removal" |
+
 
 ---
 
